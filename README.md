@@ -266,8 +266,8 @@ Columbus, Ohio, USA
 ---
 
 ## Code Availability
-> **The PathVista source code is currently being prepared for public release. The complete code, configuration files, and instructions for reproducing the experiments will be made available in this repository following publication of the manuscript.**
-> 
+The inference code is in [`inference/`](inference/), with instructions in its [README](inference/README.md). The model weights will be added to the Releases page of this repository.
+
 ## License
 
 PathVista is licensed under the Creative Commons

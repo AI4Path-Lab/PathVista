@@ -267,6 +267,18 @@ Columbus, Ohio, USA
 
 ## Code Availability
 
+
+## License
+
+PathVista is licensed under the Creative Commons
+Attribution-NonCommercial 4.0 International
+(CC BY-NC 4.0) license.
+
+For commercial use, please contact the copyright holder
+to obtain separate permission.
+
+See the LICENSE file for details.
+
 > **The PathVista source code is currently being prepared for public release. The complete code, configuration files, and instructions for reproducing the experiments will be made available in this repository following publication of the manuscript.**
 
 Please **watch or star this repository** for updates.

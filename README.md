@@ -266,8 +266,8 @@ Columbus, Ohio, USA
 ---
 
 ## Code Availability
-
-
+> **The PathVista source code is currently being prepared for public release. The complete code, configuration files, and instructions for reproducing the experiments will be made available in this repository following publication of the manuscript.**
+> 
 ## License
 
 PathVista is licensed under the Creative Commons
@@ -279,6 +279,6 @@ to obtain separate permission.
 
 See the LICENSE file for details.
 
-> **The PathVista source code is currently being prepared for public release. The complete code, configuration files, and instructions for reproducing the experiments will be made available in this repository following publication of the manuscript.**
+
 
 Please **watch or star this repository** for updates.

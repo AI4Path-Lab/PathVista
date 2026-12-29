@@ -7,7 +7,7 @@ Python 3.10, the OpenSlide library, and a CUDA GPU (inference also runs on CPU, 
 
     pip install -r requirements.txt
 
-Put the two checkpoints in `weights/`: `cellswav.pth` (cell encoder) and `pathvista.pth` (slide model). The checkpoints will be added to the Releases page of this repository.
+Put the two checkpoints in `weights/`: `cellswav.pth` (cell encoder) and `pathvista.pth` (slide model). `pathvista.pth` is included through Git LFS: run `git lfs install` before cloning, or `git lfs pull` afterwards. `cellswav.pth` will be added.
 
 ## Input
 | What | Made with | Expected |

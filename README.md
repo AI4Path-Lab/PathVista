@@ -266,7 +266,7 @@ Columbus, Ohio, USA
 ---
 
 ## Code Availability
-The inference code is in [`inference/`](inference/), with instructions in its [README](inference/README.md). The model weights will be added to the Releases page of this repository.
+The inference code is in [`inference/`](inference/), with instructions in its [README](inference/README.md). The PathVista slide model is in `inference/weights/` (Git LFS); the CellSwAV weights will be added.
 
 ## License
 

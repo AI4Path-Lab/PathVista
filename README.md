@@ -41,8 +41,6 @@ PathVista/
         └── pathvista.pth
 ```
 
-Training and evaluation scripts are not included in this release.
-
 ## Quick start
 
 Requirements: Python 3.10, the OpenSlide library, and preferably a CUDA GPU (CPU works but is slow).

@@ -95,13 +95,13 @@ Both encoders stay frozen. The downstream components are trained separately for 
 
 ## Study cohorts
 
-The source cohorts contain **4,839 patients**: 2,740 with colorectal, 1,147 with lung, and 952 with breast cancer. The number analyzed depends on the task, as shown in the second table.
+The study included **4,112 patients**: 2,013 with colorectal, 1,147 with lung, and 952 with breast cancer. Of these, 212 patients (250 slides) were used only for CellSwAV pretraining, and the remaining 3,900 were used for downstream model development and evaluation. The number analyzed depends on the task, as shown in the second table.
 
-| Source cohort | Patients |
+| Cohort | Patients |
 |---|---:|
-| Alliance (CALGB 89803) | 1,264 |
-| SURGEN | 843 |
-| TCGA-CRC (461 COAD + 172 READ) | 633 |
+| Alliance (CALGB 89803; 212 pretraining + 422 downstream) | 634 |
+| SURGEN (422 SR386 + 398 SR1482) | 820 |
+| TCGA-CRC (413 COAD + 146 READ) | 559 |
 | Wake Forest invasive lung adenocarcinoma (ILA) | 189 |
 | TCGA-NSCLC | 958 |
 | TCGA-BRCA | 952 |
@@ -113,9 +113,9 @@ The source cohorts contain **4,839 patients**: 2,740 with colorectal, 1,147 with
 | TCGA-COAD | OS and DSS | 413 | External validation |
 | TCGA-COAD, stage III | OS and DSS | 124 | External subgroup validation |
 | SURGEN (SR386) | OS and DSS | 422 | External validation |
-| TCGA-CRC | Five-year survival (binary) | 112 | External validation |
-| TCGA-COAD | Five-year survival (binary) | 86 | External validation |
-| SURGEN (SR386) | Five-year survival (binary) | 357 | External validation |
+| TCGA-CRC | Five-year cancer-specific survival (binary) | 112 | External validation |
+| TCGA-COAD | Five-year cancer-specific survival (binary) | 86 | External validation |
+| SURGEN (SR386) | Five-year cancer-specific survival (binary) | 357 | External validation |
 | TCGA-CRC | MSI status | 454 | Five-fold cross-validation |
 | SURGEN (SR1482) | *BRAF* mutation | 334 | Five-fold cross-validation |
 | SURGEN (SR1482) | *KRAS* mutation | 398 | Five-fold cross-validation |
@@ -159,7 +159,7 @@ Mean ± SD over five folds.
 |---|---:|---:|
 | MSI | 0.914 ± 0.032 | 80.70 ± 4.97 |
 | *BRAF* | 0.826 ± 0.059 | 77.83 ± 7.12 |
-| *KRAS* | 0.607 ± 0.026 | 59.10 ± 3.77 |
+| *KRAS* | 0.609 ± 0.026 | 59.10 ± 3.77 |
 
 ### Lung and breast cancer
 
